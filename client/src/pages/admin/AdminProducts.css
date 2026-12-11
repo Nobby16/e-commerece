@@ -1,0 +1,3 @@
+.admin-toolbar { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.25rem; flex-wrap: wrap; }
+.product-form-modal { max-width: 700px; max-height: 90vh; overflow-y: auto; }
+.form-row-modal { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 0 1rem; }

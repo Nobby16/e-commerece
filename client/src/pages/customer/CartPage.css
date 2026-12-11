@@ -1,0 +1,26 @@
+.cart-layout { display: grid; grid-template-columns: 1fr 360px; gap: 2rem; align-items: start; }
+.cart-items { display: flex; flex-direction: column; gap: 1rem; }
+.cart-item { display: flex; align-items: center; gap: 1rem; padding: 1rem; }
+.cart-item-img { width: 80px; height: 80px; object-fit: cover; border-radius: var(--radius); flex-shrink: 0; }
+.cart-item-info { flex: 1; display: flex; flex-direction: column; gap: .2rem; }
+.cart-item-name { font-weight: 600; color: var(--color-text); }
+.cart-item-name:hover { color: var(--color-primary); }
+.cart-item-category { font-size: .78rem; color: var(--color-text-muted); }
+.cart-item-price { font-size: .875rem; color: var(--color-text-muted); }
+.cart-item-qty { display: flex; align-items: center; gap: .4rem; }
+.qty-btn { width: 30px; height: 30px; border: 1.5px solid var(--color-border); border-radius: var(--radius); background: #fff; font-size: 1rem; display: flex; align-items: center; justify-content: center; transition: all .15s; }
+.qty-btn:hover:not(:disabled) { border-color: var(--color-primary); color: var(--color-primary); }
+.qty-display { min-width: 32px; text-align: center; font-weight: 600; }
+.cart-item-subtotal { font-weight: 700; font-size: 1rem; min-width: 72px; text-align: right; }
+.remove-btn { color: var(--color-text-muted); padding: .4rem; border-radius: var(--radius); transition: color .15s, background .15s; }
+.remove-btn:hover { color: var(--color-danger); background: #fee2e2; }
+.cart-actions-row { display: flex; justify-content: flex-start; padding-top: .5rem; }
+
+.cart-summary { padding: 1.5rem; }
+.cart-summary-title { font-size: 1.2rem; font-weight: 700; margin-bottom: 1.25rem; }
+.summary-row { display: flex; justify-content: space-between; padding: .6rem 0; border-bottom: 1px solid var(--color-border); font-size: .95rem; }
+.summary-total { border-bottom: none; font-size: 1.1rem; padding-top: 1rem; }
+.free-shipping-note { font-size: .8rem; color: var(--color-success); margin-top: .5rem; }
+.secure-note { text-align: center; font-size: .8rem; color: var(--color-text-muted); margin-top: .75rem; }
+
+@media (max-width: 768px) { .cart-layout { grid-template-columns: 1fr; } .cart-item { flex-wrap: wrap; } }
